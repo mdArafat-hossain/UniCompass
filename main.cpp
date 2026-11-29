@@ -28,7 +28,7 @@ public:
         getline(cin, district);
         district = lowercase_convert(district); //convert all uppercase to lowercase
 
-        cout << "University type (press 0 to see all types of universities): ";
+        cout << "University type (public / private / international / all): ";
         getline(cin,university_type);
         university_type = lowercase_convert(university_type);
     }

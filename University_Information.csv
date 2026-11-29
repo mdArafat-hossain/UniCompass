@@ -1,3 +1,50 @@
 University Name,District,University Type,Available Course,Tuition Fee,Scholarship Availability,Ranking,Semester Starting Month,Email,Number,Website
-BRAC,dhaka,private,CSE,45000,Yes,45,4,xyxz,4500,fsdafsj
-NSU,dhaka,private,CSE,8500,Yes,45,4,xyxz,4500,fsdafsj
+Bangladesh University of Business and Technology,dhaka,private,CSE; DSE; EEE; BBA; Economics; English; LLB; MBA; EMBA; MSc; MA; LLM.,600000,Yes,9953,Tri-semester,info@bubt.edu.bd,02-4803-6351,https://www.bubt.edu.bd/
+Dhaka University,dhaka,public,CSE; EEE; BBA; Accounting; Finance; Marketing; Economics; English; Law (LLB); Mathematics; Physics; Chemistry; Statistics; Pharmacy; Microbiology; Biochemistry; Sociology; Political Science; International Relations; Public Administration; Psychology; Geography; History.,30000,Yes,828,Bi-semester,registrar@du.ac.bd,9666911463,https://www.du.ac.bd/
+Bangladesh University of Engineering & Technology (BUET),dhaka,public,CSE; EEE; CE; ME; Architecture,50000,Yes,1209,Bi-semester,registrar@buet.ac.bd,02-55666000,https://www.buet.ac.bd
+North South University (NSU),dhaka,private,CSE; BBA; EEE; Economics; Pharmacy,1000000,Yes,2925,Both,info@northsouth.edu,255668200,https://www.northsouth.edu
+BRAC University (BRACU),dhaka,private,CSE; BBA; EEE; Economics; Pharmacy,800000,Yes,2271,Tri-semester,info@bracu.ac.bd,9638464646,https://www.bracu.ac.bd
+Daffodil International University (DIU),dhaka,private,CSE; BBA; EEE; SWE; Pharmacy,675000,Yes,2645,Both,info@daffodilvarsity.edu.bd,9617901212,https://daffodilvarsity.edu.bd
+University of Rajshahi (RU),Rrajshahi,public,CSE; BBA; Economics; Law; Pharmacy,45000,Yes,1727,Bi-semester,registrar@ru.ac.bd,2588865011,https://www.ru.ac.bd
+Jahangirnagar University (JU),dhaka,public,CSE; BBA; Economics; Pharmacy; Statistics,45000,Yes,2209,Bi-semester,registrar@juniv.edu,2224491045,https://juniv.edu
+University of Chittagong (CU),chattogram,public,CSE; BBA; Economics; Law; Pharmacy,45000,Yes,2572,Bi-semester,registrarcu66@cu.ac.bd,031-726311,https://cu.ac.bd
+Shahjalal University of Science & Technology (SUST),sylhet,public,CSE; EEE; SWE; Chemistry; Economics,50000,Yes,3629,Bi-semester,registrar@sust.edu,2996631026,https://www.sust.edu
+Bangladesh Agricultural University (BAU),mymensingh,public,Agriculture; Veterinary; Fisheries; DVM,45000,Yes,2633,Bi-semester,registrar@bau.edu.bd,9167333,https://www.bau.edu.bd
+Khulna University (KU),khulna,public,CSE; EEE; Architecture; Economics; Pharmacy,50000,Yes,4188,Bi-semester,registrar@ku.ac.bd,041-720171,https://ku.ac.bd
+Jagannath University (JnU),dhaka,public,CSE; BBA; Economics; Law; Pharmacy,45000,Yes,3946,Bi-semester,registrar@jnu.ac.bd,29534255,https://jnu.ac.bd
+Bangladesh University of Professionals (BUP),dhaka,public,BBA; CSE; Economics; IR; Law,200000,Yes,4242,Bi-semester,info@bup.edu.bd,8.80967E+12,https://bup.edu.bd
+"Islamic University, Bangladesh (IU)",kushtia,public,CSE; EEE; BBA; Law; English,50000,Yes,3114,Bi-semester,registrar@iu.ac.bd,071-74910,https://iu.ac.bd
+Khulna University of Engineering & Technology (KUET),khulna,public,CSE; EEE; CE; ME; Architecture,75000,Yes,3480,Bi-semester,registrar@kuet.ac.bd,041-769468,https://www.kuet.ac.bd
+Rajshahi University of Engineering & Technology (RUET),rajshahi,public,CSE; EEE; CE; ME; IPE,75000,Yes,4274,Bi-semester,registrar@ruet.ac.bd,0721-750742,https://www.ruet.ac.bd
+Chittagong University of Engineering & Technology (CUET),chattogram,public,CSE; EEE; CE; ME; Architecture,75000,Yes,4547,Bi-semester,registrar@cuet.ac.bd,031-714911,https://www.cuet.ac.bd
+Dhaka University of Engineering & Technology (DUET),gazipur,public,CSE; EEE; CE; ME; Textile,75000,Yes,6406,Bi-semester,reg_duet@duet.ac.bd,02-920734,https://www.duet.ac.bd
+Ahsanullah University of Science & Technology (AUST),dhaka,private,CSE; EEE; CE; ME; Architecture,800000,Yes,5774,Bi-semester,info@aust.edu,02-8870418,https://www.aust.edu
+American International University-Bangladesh (AIUB),dhaka,private,CSE; EEE; BBA; Pharmacy; Architecture,850000,Yes,3540,Tri-semester,info@aiub.edu,02-8414046,https://www.aiub.edu
+East West University (EWU),dhaka,private,CSE; BBA; EEE; Economics; Pharmacy,750000,Yes,4090,Tri-semester,admissions@ewubd.edu,02-8414046,https://www.ewubd.edu
+"Independent University, Bangladesh (IUB)",dhaka,private,CSE; BBA; EEE; Environmental Science; Economics,950000,Yes,4043,Tri-semester,info@iub.edu.bd,9666775577,https://www.iub.edu.bd
+United International University (UIU),dhaka,private,CSE; EEE; BBA; Economics; Data Science,750000,Yes,5436,Tri-semester,Info@uiu.ac.bd,02-8431645,https://www.uiu.ac.bd
+Islamic University of Technology (IUT),gazipur,international,CSE; EEE; ME; CE; BBA,850000,Yes,5620,Bi-semester,registrar@iut-dhaka.edu,8802996691254~59,https://www.iutoic-dhaka.edu
+Bangladesh University of Textiles (BUTEX),dhaka,public,Textile Engineering; Apparel Engineering; Fashion Design,75000,Yes,3721,Bi-semester,registrar@butex.edu.bd,88 02 58151788,https://www.butex.edu.bd
+Sher-e-Bangla Agricultural University (SAU),dhaka,public,Agriculture; Veterinary; Agribusiness; Fisheries,45000,Yes,3920,Bi-semester,info@sau.edu.bd,02-58151788,https://www.sau.edu.bd
+Hajee Mohammad Danesh Science & Technology University (HSTU),dinajpur,public,CSE; EEE; Agriculture; Veterinary; BBA,50000,Yes,4836,Bi-semester,registrar@hstu.ac.bd,880-531-61355,https://www.hstu.ac.bd
+Noakhali Science & Technology University (NSTU),noakhali,public,CSE; EEE; Pharmacy; Microbiology; BBA,50000,Yes,5018,Bi-semester,registrar@office.nstu.ac.bd,02-589922322,https://nstu.edu.bd
+Jashore University of Science & Technology (JUST),jashore,public,CSE; EEE; Pharmacy; Microbiology; Genetic Engineering,50000,Yes,5738,Bi-semester,registrar@just.edu.bd,2334496501,https://just.edu.bd
+Mawlana Bhashani Science & Technology University (MBSTU),tangail,public,CSE; ICT; EEE; Pharmacy; Biotechnology,50000,Yes,5148,Bi-semester,registrar@mbstu.ac.bd,880-921-55399,https://mbstu.ac.bd
+Patuakhali Science & Technology University (PSTU),patuakhali,public,Agriculture; CSE; BBA; Fisheries; Veterinary,50000,Yes,5270,Bi-semester,registrar@pstu.ac.bd,2478883476,https://pstu.ac.bd
+Pabna University of Science & Technology (PUST),pabna,public,CSE; EEE; Pharmacy; Economics; Mathematics,50000,Yes,5705,Bi-semester,registraroffice@pust.ac.bd,8.80259E+12,https://pust.ac.bd
+"Begum Rokeya University, Rangpur (BRUR)",rangpur,public,CSE; Economics; BBA; English; Statistics,45000,Yes,4309,Bi-semester,info@brur.ac.bd,880-921-55399,https://brur.ac.bd
+Comilla University (CoU),cumilla,public,CSE; ICT; BBA; Economics; Law,45000,Yes,5663,Bi-semester,registrar@cou.ac.bd,880-921-55400,https://cou.ac.bd
+University of Barishal (BU),barishal,public,CSE; BBA; Economics; Law; English,45000,Yes,10612,Bi-semester,registrar@bu.ac.bd,2334411101,https://bu.ac.bd
+Bangladesh Maritime University (BMU),dhaka,public,Naval Architecture; Maritime Science; Oceanography; Port Management,75000,Yes,9180,Bi-semester,info@bmu.edu.bd,88 09666776868,https://bmu.edu.bd
+Chittagong Veterinary and Animal Sciences University (CVASU),chattogram,public,Veterinary; Animal Science; Fisheries; Food Science,50000,Yes,5724,Bi-semester,registrarcvasu@gmail.com,2334466153,https://cvasu.ac.bd
+Sylhet Agricultural University,sylhet,public,Agriculture; Veterinary; Fisheries; Agricultural Economics,50000,Yes,5646,Bi-semester,registrar@sau.ac.bd,031-2566374,https://sau.ac.bd
+National University (NU),gazipur,public,BBA; Accounting; Economics; English; Political Science,65000,Yes,3021,Tri-semester,registrar@nu.ac.bd,082-760930,https://www.nu.ac.bd
+Bangladesh Open University (BOU),gazipur,public,BBA; BA; BSS; Education; Agriculture,65000,Yes,5787,Bi-semester,registrar@bou.ac.bd,29291018,https://bou.ac.bd
+Bangladesh University of Business & Technology (BUBT),dhaka,private,CSE; EEE; BBA; Economics; Law,550000,Yes,9953,Tri-semester,info@bubt.edu.bd,9666730730,https://www.bubt.edu.bd
+Southeast University (SEU),dhaka,private,CSE; EEE; BBA; Pharmacy; Law,600000,Yes,8725,Tri-semester,info@seu.edu.bd,02-4803-6351,https://seu.edu.bd
+Green University of Bangladesh (GUB),dhaka,private,CSE; EEE; BBA; Law; Textile,600000,Yes,6162,Bi-semester,admission@green.edu.bd,55034135,https://green.edu.bd
+University of Liberal Arts Bangladesh (ULAB),dhaka,private,Media Studies; CSE; BBA; English; Journalism,700000,Yes,8505,Tri-semester,admission@ulab.edu.bd,88-02-223328001,https://ulab.edu.bd
+International University of Business Agriculture and Technology (IUBAT),dhaka,private,CSE; BBA; Agriculture; Nursing; Civil Engineering,600000,Yes,9332,Tri-semester,info@iubat.edu,88 01714 014 933,https://www.iubat.edu
+Metropolitan University,sylhet,private,CSE; EEE; BBA; Law; English,550000,Yes,9616,Tri-semester,info@metrouni.edu.bd,88 01313 050044,https://metrouni.edu.bd
+University of Asia Pacific (UAP),dhaka,private,CSE; EEE; CE; Pharmacy; Architecture,700000,Yes,9455,Bi-semester,register@uap.edu,01313-050044,https://www.uap-bd.edu
+State University of Bangladesh (SUB),dhaka,private,Pharmacy; Food Engineering; BBA; CSE; Public Health,600000,Yes,7225,Both,info@sub.edu.bd,8802-41010626-9,https://sub.ac.bd

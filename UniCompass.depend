@@ -1,5 +1,5 @@
 # depslib dependency file v1.0
-1795103480 source:e:\projects\c++\unicompass\main.cpp
+1795979118 source:e:\projects\c++\unicompass\main.cpp
 	<iostream>
 	<string>
 	"Utilities/Utilities.h"
@@ -15,7 +15,7 @@
 1795103571 e:\projects\c++\unicompass\algorithms\algorithms.h
 	<string>
 
-1795083789 source:e:\projects\c++\unicompass\algorithms\algorithms.cpp
+1795195681 source:e:\projects\c++\unicompass\algorithms\algorithms.cpp
 	<iostream>
 	<fstream>
 	<string>
