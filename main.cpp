@@ -41,9 +41,11 @@ public:
 
         if (count > 0)
         {
-            cout << "Sort Universities by ,\n"
+            cout << "\nSort Universities by ,\n"
             << "1) Overall Ranking \n"
             << "2) Lowest Tuition Fee\n";
+
+            cout << "\nYour Answer: ";
 
             Sort = int_validation(2);
 
