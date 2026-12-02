@@ -12,7 +12,7 @@ int filter(int tuition_fee, string district, string university_type)
     //university name, district, university type, available course, tuition fee, scholarship, ranking;
 
     int count = 0;
-    string name, dist, type, course, fee, scholarship, ranking, time, line;
+    string name, dist, type, course, fee, scholarship, ranking, calender, line;
     string email, number, website;
 
     ifstream file("University_Information.csv");
@@ -32,7 +32,7 @@ int filter(int tuition_fee, string district, string university_type)
         getline(file, fee, ',');
         getline(file, scholarship, ',');
         getline(file, ranking, ',');
-        getline(file, time, ',');
+        getline(file, calender, ',');
         getline(file, email, ',');
         getline(file, number, ',');
         getline(file, website);
@@ -52,7 +52,7 @@ int filter(int tuition_fee, string district, string university_type)
                          << fee << ","
                          << scholarship << ","
                          << ranking << ","
-                         << time << ","
+                         << calender << ","
                          << email << ","
                          << number << ","
                          << website << endl;
